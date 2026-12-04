@@ -172,5 +172,11 @@
   "id": "washing-machine/lg/de",
   "format": "story",
   "videoId": "juIMElgB7ak"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "microwave/samsung/se",
+  "format": "danger",
+  "videoId": "pIt2RfDFnJw"
  }
 ]
