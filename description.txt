@@ -1,0 +1,21 @@
+Voltas AC E2 error ka matlab: Conventional split and window: coil sensor short or open. Inverter: indoor fan zero-crossing abnormal. Voltas AC pe E2 code aaye to kya karein, Hindi mein.
+
+Voltas AC में E2 का मतलब मॉडल पर निर्भर है। सामान्य स्प्लिट और विंडो AC में कॉइल सेंसर शॉर्ट या खुला है। इन्वर्टर मॉडल में अंदर के पंखे का zero-crossing सिग्नल गड़बड़ है।
+
+E2 on a Voltas AC depends on the model. Voltas's "conventional series" table says E2 shows when the indoor coil sensor is short or open, and the window AC manuals say E2 is a coil sensor short or open. On inverter models (SAC 183V WZJ split, WAC 183V ADI window) and in the Wi-Fi error list, E2 means indoor fan zero-crossing detection abnormal, and the outdoor light flashes 27 times. Both need a technician.
+
+Poori guide (steps, English + हिंदी): https://faultdecode.com/ac/voltas/e2/
+Voltas ke saare error codes: https://faultdecode.com/ac/voltas/
+
+Official source (brand ki apni site / manual):
+- Voltas SAC 123 Vectra Elegant split AC user manual: Protection, "Error code for conventional series models" and Wi-Fi Error Code: https://vcareapi.voltasworld.com/dms/file?id=8aa8c777079aa15736dcf9a244794e1a
+- Voltas WAC 173 DZA window AC manual: Error Codes (E1, E2, E3, HF, dF): https://vcareapi.voltasworld.com/dms/file?id=79372326257fedcc0e439ea94ca15a5f
+- Voltas WAC 093 Vectra Platina window AC manual: Operational Instructions, Error Codes, p.10: https://vcareapi.voltasworld.com/dms/file?id=32d82f623587e6d951a2ff7b6ec6f9ec
+- Voltas SAC 183V WZJ Smart Voice (R32) inverter split AC manual: error code table with ODU light flashes, p.30: https://vcareapi.voltasworld.com/dms/file?id=a3b0670624f4e5ff549d5970cae88489
+- Voltas WAC 183V ADI inverter window AC manual: Troubleshooting, Wiring Diagram & Error Code, p.15: https://vcareapi.voltasworld.com/dms/file?id=7aa1b7534599e77a1d7ca0e7a56f1e58
+- Voltas service portal: user manuals by model (voltasservice.com): https://voltasservice.com/
+Checked: 2026-10-27
+
+Apna error code comment mein likhiye, agla video usi pe.
+
+#VoltasAC #E2 #ACerror #errorcode #shorts

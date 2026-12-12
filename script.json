@@ -1,0 +1,41 @@
+{
+  "id": "ac/voltas/e2",
+  "format": "story",
+  "wrong": null,
+  "theme": "studio",
+  "voice": "edge",
+  "seconds": 39,
+  "scenes": [
+    {
+      "kind": "hook",
+      "say": "AC चल रहा था, और अचानक डिस्प्ले पर आया E2। अब क्या करें?",
+      "caption": "Achanak display pe E2. Ab kya karein?"
+    },
+    {
+      "kind": "meaning",
+      "say": "इसका मतलब: Voltas AC में E2 का मतलब मॉडल पर निर्भर है। सामान्य स्प्लिट और विंडो AC में कॉइल सेंसर शॉर्ट या खुला है। इन्वर्टर मॉडल में अंदर के पंखे का zero-crossing सिग्नल गड़बड़ है।",
+      "caption": "Conventional split and window: coil sensor short or open. Inverter: indoor fan zero-crossing abnormal",
+      "hindi": "Voltas AC में E2 का मतलब मॉडल पर निर्भर है। सामान्य स्प्लिट और विंडो AC में कॉइल सेंसर शॉर्ट या खुला है। इन्वर्टर मॉडल में अंदर के पंखे का zero-crossing सिग्नल गड़बड़ है।"
+    },
+    {
+      "kind": "step",
+      "n": 1,
+      "of": 4,
+      "say": "स्टिकर से मॉडल का नाम देखें।",
+      "hindi": "स्टिकर से मॉडल का नाम देखें।"
+    },
+    {
+      "kind": "step",
+      "n": 2,
+      "of": 4,
+      "say": "AC बंद करें, प्लग निकालें, फिर चालू करें। कंप्रेसर दोबारा चलने में लगभग 3 मिनट लेता है।",
+      "hindi": "AC बंद करें, प्लग निकालें, फिर चालू करें। कंप्रेसर दोबारा चलने में लगभग 3 मिनट लेता है।"
+    },
+    {
+      "kind": "outro",
+      "say": "बाकी स्टेप्स और पूरी गाइड फॉल्ट डीकोड डॉट कॉम पर।",
+      "caption": "faultdecode.com/ac/voltas/e2",
+      "more": 2
+    }
+  ]
+}
