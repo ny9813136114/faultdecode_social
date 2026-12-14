@@ -208,5 +208,11 @@
   "id": "washing-machine/lg/cl",
   "format": "meaning",
   "videoId": "C0u_kyhLNk4"
+ },
+ {
+  "date": "2026-12-15",
+  "id": "washing-machine/bosch/e17",
+  "format": "quiz",
+  "videoId": "IOt73zwM0NA"
  }
 ]
