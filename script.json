@@ -1,0 +1,48 @@
+{
+  "id": "washing-machine/samsung/de",
+  "format": "story",
+  "wrong": null,
+  "theme": "studio",
+  "voice": "edge",
+  "seconds": 35,
+  "scenes": [
+    {
+      "kind": "hook",
+      "say": "Washing Machine चल रहा था, और अचानक डिस्प्ले पर आया dE। अब क्या करें?",
+      "caption": "Achanak display pe dE. Ab kya karein?"
+    },
+    {
+      "kind": "meaning",
+      "say": "इसका मतलब: DE या DC का मतलब है दरवाज़ा खुला है या ठीक से बंद नहीं हुआ। अक्सर कोई कपड़ा दरवाज़े में फंसा होता है या मशीन ज़्यादा भरी होती है।",
+      "caption": "Door open or not shut properly",
+      "hindi": "DE या DC का मतलब है दरवाज़ा खुला है या ठीक से बंद नहीं हुआ। अक्सर कोई कपड़ा दरवाज़े में फंसा होता है या मशीन ज़्यादा भरी होती है।"
+    },
+    {
+      "kind": "step",
+      "n": 1,
+      "of": 4,
+      "say": "प्लग निकालें।",
+      "hindi": "प्लग निकालें।"
+    },
+    {
+      "kind": "step",
+      "n": 2,
+      "of": 4,
+      "say": "दरवाज़े में फंसा कपड़ा निकालें और ज़्यादा कपड़े न भरें।",
+      "hindi": "दरवाज़े में फंसा कपड़ा निकालें और ज़्यादा कपड़े न भरें।"
+    },
+    {
+      "kind": "step",
+      "n": 3,
+      "of": 4,
+      "say": "दरवाज़ा अच्छी तरह बंद करें।",
+      "hindi": "दरवाज़ा अच्छी तरह बंद करें।"
+    },
+    {
+      "kind": "outro",
+      "say": "बाकी स्टेप्स और पूरी गाइड फॉल्ट डीकोड डॉट कॉम पर।",
+      "caption": "faultdecode.com/washing-machine/samsung/de",
+      "more": 1
+    }
+  ]
+}
