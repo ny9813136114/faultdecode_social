@@ -1,0 +1,18 @@
+LG Washing Machine FE error ka matlab: Water overfilling. LG Washing Machine pe FE code aaye to kya karein, Hindi mein.
+
+FE का मतलब है LG वॉशिंग मशीन में ज़रूरत से ज़्यादा पानी भर गया है।
+
+FE means your LG washing machine has too much water in the tub (overfill). On front load, check whether extra water is coming in through the detergent drawer, then restart the machine and run Quick 30. On top load, unplug, plug back in and run again. If FE keeps coming, LG says the water level sensor may be faulty and service is needed.
+
+Poori guide (steps, English + हिंदी): https://faultdecode.com/washing-machine/lg/fe/
+LG ke saare error codes: https://faultdecode.com/washing-machine/lg/
+
+Official source (brand ki apni site / manual):
+- LG Malaysia: front load washer error code list (new): https://www.lg.com/my/support/product-support/troubleshoot/help-library/cs-CT52009169-20155069437502/
+- LG India: top load washer error code list: https://www.lg.com/in/support/product-support/troubleshoot/help-library/cs-CT52006627-20154403824705/
+- LG Saudi Arabia: FE error code: https://www.lg.com/sa_en/support/product-support/troubleshoot/help-library/cs-CT31903438-20153082786277/
+Checked: 2026-10-25
+
+Apna error code comment mein likhiye, agla video usi pe.
+
+#LGWashingMachine #FE #WashingMachineerror #errorcode #shorts
