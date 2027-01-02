@@ -1,0 +1,20 @@
+Voltas AC E3 error ka matlab: Coil sensor fault (which coil depends on the model). Voltas AC pe E3 code aaye to kya karein, Hindi mein.
+
+Voltas AC में E3 का मतलब कॉइल सेंसर की खराबी है। सामान्य स्प्लिट में बाहर की कॉइल का सेंसर, विंडो AC में हीट मोड में कंडेंसर कॉइल सेंसर, इन्वर्टर में अंदर की कॉइल।
+
+E3 on a Voltas AC depends on the model. In the "conventional series" table, E3 shows when the outdoor (ODU) coil sensor is short or open. The window AC manuals say E3 shows when the condenser coil sensor is short or open in heat mode. On inverter models (SAC 183V WZJ, WAC 183V ADI) and in the Wi-Fi list, E3 is an indoor coil fault and sensor fault, and the outdoor light flashes 28 times. All need a technician.
+
+Poori guide (steps, English + हिंदी): https://faultdecode.com/ac/voltas/e3/
+Voltas ke saare error codes: https://faultdecode.com/ac/voltas/
+
+Official source (brand ki apni site / manual):
+- Voltas SAC 123 Vectra Elegant split AC user manual: Protection, "Error code for conventional series models" and Wi-Fi Error Code: https://vcareapi.voltasworld.com/dms/file?id=8aa8c777079aa15736dcf9a244794e1a
+- Voltas WAC 173 DZA window AC manual: Error Codes (E1, E2, E3, HF, dF): https://vcareapi.voltasworld.com/dms/file?id=79372326257fedcc0e439ea94ca15a5f
+- Voltas SAC 183V WZJ Smart Voice (R32) inverter split AC manual: error code table with ODU light flashes, p.30: https://vcareapi.voltasworld.com/dms/file?id=a3b0670624f4e5ff549d5970cae88489
+- Voltas WAC 183V ADI inverter window AC manual: Troubleshooting, Wiring Diagram & Error Code, p.15: https://vcareapi.voltasworld.com/dms/file?id=7aa1b7534599e77a1d7ca0e7a56f1e58
+- Voltas service portal: user manuals by model (voltasservice.com): https://voltasservice.com/
+Checked: 2026-10-27
+
+Apna error code comment mein likhiye, agla video usi pe.
+
+#VoltasAC #E3 #ACerror #errorcode #shorts
